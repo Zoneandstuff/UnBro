@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LockIn — Coming Soon</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            lockin: {
+              50: '#eef7ff',
+              100: '#d9ecff',
+              200: '#b9dcff',
+              300: '#84c4ff',
+              400: '#4ca5ff',
+              500: '#2f86ff',
+              600: '#1f68f2',
+              700: '#1d51c8',
+              800: '#1d45a1',
+              900: '#1c3d7f'
+            }
+          },
+          boxShadow: {
+            soft: '0 20px 60px rgba(15, 23, 42, 0.12)'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-950 text-white antialiased selection:bg-lockin-400/30 selection:text-white">
+  <div class="min-h-screen bg-[radial-gradient(circle_at_top,_rgba(47,134,255,0.18),_transparent_30%),linear-gradient(to_bottom,_#0f172a,_#020617)]">
+    <!-- Header -->
+    <header class="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-8">
+      <div class="flex items-center gap-3">
+        <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-white/10 ring-1 ring-white/10 backdrop-blur">
+          <span class="text-lg font-black tracking-tight">L</span>
+        </div>
+        <div>
+          <p class="text-sm font-medium uppercase tracking-[0.28em] text-slate-300">LockIn</p>
+          <p class="text-xs text-slate-400">Coming Soon</p>
+        </div>
+      </div>
+      <a href="#contact" class="hidden rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-slate-900 shadow-soft transition hover:scale-[1.02] hover:bg-slate-100 sm:inline-flex">
+        Contact Us
+      </a>
+    </header>
+
+    <!-- Hero -->
+    <main class="mx-auto max-w-7xl px-6 pb-16 pt-8 lg:px-8 lg:pb-24 lg:pt-12">
+      <section class="grid items-center gap-14 lg:grid-cols-2">
+        <div>
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-200 backdrop-blur">
+            <span class="inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+            Built for students, adults, and busy professionals
+          </div>
+
+          <h1 class="max-w-3xl text-5xl font-black leading-tight tracking-tight sm:text-6xl lg:text-7xl">
+            Lock in your goals.
+            <span class="block bg-gradient-to-r from-lockin-300 via-white to-lockin-400 bg-clip-text text-transparent">
+              Stop procrastinating.
+            </span>
+          </h1>
+
+          <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-300 sm:text-xl">
+            LockIn is an online productivity platform that helps people organize tasks, plan smarter, multitask better, and stay consistent with personal accountability.
+          </p>
+
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a href="#subscribe" class="inline-flex items-center justify-center rounded-full bg-lockin-500 px-6 py-3.5 text-sm font-semibold text-white shadow-soft transition hover:-translate-y-0.5 hover:bg-lockin-400">
+              Join the Waitlist
+            </a>
+            <a href="#story" class="inline-flex items-center justify-center rounded-full border border-white/15 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-white/10">
+              Learn More
+            </a>
+          </div>
+
+          <div class="mt-10 grid max-w-2xl gap-4 sm:grid-cols-3">
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
+              <p class="text-2xl font-bold">01</p>
+              <p class="mt-2 text-sm text-slate-300">Plan your day with clarity</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
+              <p class="text-2xl font-bold">02</p>
+              <p class="mt-2 text-sm text-slate-300">Stay accountable with support</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
+              <p class="text-2xl font-bold">03</p>
+              <p class="mt-2 text-sm text-slate-300">Build lasting consistency</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero card -->
+        <div class="relative">
+          <div class="absolute -inset-6 rounded-[2rem] bg-lockin-500/20 blur-3xl"></div>
+          <div class="relative overflow-hidden rounded-[2rem] border border-white/10 bg-white/8 p-6 shadow-soft backdrop-blur-xl">
+            <div class="flex items-center justify-between">
+              <div>
+                <p class="text-sm font-medium text-slate-300">Product Preview</p>
+                <h2 class="mt-1 text-2xl font-bold">Your productivity command center</h2>
+              </div>
+              <div class="rounded-full bg-emerald-400/15 px-3 py-1 text-xs font-semibold text-emerald-300 ring-1 ring-emerald-400/20">
+                Coming Soon
+              </div>
+            </div>
+
+            <div class="mt-6 grid gap-4 sm:grid-cols-2">
+              <div class="rounded-2xl bg-slate-900/60 p-4 ring-1 ring-white/10">
+                <p class="text-sm text-slate-400">Today’s Focus</p>
+                <p class="mt-2 text-xl font-semibold">3 priorities</p>
+                <div class="mt-4 space-y-3">
+                  <div class="rounded-xl bg-white/5 p-3 text-sm text-slate-200">Finish assignment draft</div>
+                  <div class="rounded-xl bg-white/5 p-3 text-sm text-slate-200">Review meeting notes</div>
+                  <div class="rounded-xl bg-white/5 p-3 text-sm text-slate-200">Plan tomorrow</div>
+                </div>
+              </div>
+              <div class="rounded-2xl bg-slate-900/60 p-4 ring-1 ring-white/10">
+                <p class="text-sm text-slate-400">Accountability</p>
+                <p class="mt-2 text-xl font-semibold">1-to-1 Human Support</p>
+                <p class="mt-4 text-sm leading-6 text-slate-300">
+                  Extra help for users who need a real person to stay on track, build habits, and follow through.
+                </p>
+              </div>
+            </div>
+
+            <div class="mt-4 rounded-2xl border border-dashed border-white/15 bg-white/5 p-4 text-sm text-slate-300">
+              Organized tasks · Better planning · Focused execution · Less procrastination
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Story -->
+      <section id="story" class="mt-20 grid gap-6 lg:grid-cols-3">
+        <div class="rounded-[2rem] border border-white/10 bg-white/5 p-8 lg:col-span-1">
+          <p class="text-sm font-semibold uppercase tracking-[0.25em] text-lockin-300">Our Story</p>
+          <h2 class="mt-3 text-3xl font-bold">Why LockIn exists</h2>
+        </div>
+        <div class="rounded-[2rem] border border-white/10 bg-white/5 p-8 lg:col-span-2">
+          <p class="text-lg leading-8 text-slate-300">
+            I am <span class="font-semibold text-white">Noorain Seher</span>, a Class 12 student from <span class="font-semibold text-white">Global Indian International School, Abu Dhabi</span>. LockIn was created to help people overcome procrastination with simple organization tools, smart planning, multitasking support, scheduling features, and one-to-one human accountability sessions for users who need extra guidance.
+          </p>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section class="mt-6 rounded-[2rem] border border-white/10 bg-white/5 p-8 lg:p-10">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.25em] text-lockin-300">How it Works</p>
+            <h2 class="mt-3 text-3xl font-bold">Simple steps, lasting momentum</h2>
+          </div>
+          <p class="max-w-xl text-sm leading-6 text-slate-400">
+            Designed to be easy to use, whether you are managing classes, work, meetings, deadlines, or personal goals.
+          </p>
+        </div>
+
+        <div class="mt-8 grid gap-5 md:grid-cols-3">
+          <div class="rounded-2xl bg-slate-900/50 p-6 ring-1 ring-white/10">
+            <p class="text-sm font-semibold text-lockin-300">Step 1</p>
+            <h3 class="mt-2 text-xl font-semibold">Add your goals</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-300">Create tasks, priorities, and timelines in one organized place.</p>
+          </div>
+          <div class="rounded-2xl bg-slate-900/50 p-6 ring-1 ring-white/10">
+            <p class="text-sm font-semibold text-lockin-300">Step 2</p>
+            <h3 class="mt-2 text-xl font-semibold">Plan with structure</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-300">Use scheduling and planning features to break work into manageable actions.</p>
+          </div>
+          <div class="rounded-2xl bg-slate-900/50 p-6 ring-1 ring-white/10">
+            <p class="text-sm font-semibold text-lockin-300">Step 3</p>
+            <h3 class="mt-2 text-xl font-semibold">Stay accountable</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-300">Get support from the platform and optional human accountability sessions when you need extra help.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Subscribe + Contact -->
+      <section id="subscribe" class="mt-6 grid gap-6 lg:grid-cols-2">
+        <div class="rounded-[2rem] border border-white/10 bg-gradient-to-br from-lockin-600/20 to-white/5 p-8 shadow-soft">
+          <p class="text-sm font-semibold uppercase tracking-[0.25em] text-lockin-300">Stay Updated</p>
+          <h2 class="mt-3 text-3xl font-bold">Get early access before launch</h2>
+          <p class="mt-3 max-w-xl text-sm leading-6 text-slate-300">
+            Join the LockIn waitlist to receive launch updates, early announcements, and product news.
+          </p>
+
+          <form class="mt-6 space-y-4">
+            <div>
+              <label for="name" class="mb-2 block text-sm font-medium text-slate-200">Full Name</label>
+              <input id="name" type="text" placeholder="Your name" class="w-full rounded-2xl border border-white/10 bg-slate-950/60 px-4 py-3 text-white placeholder:text-slate-500 outline-none ring-0 transition focus:border-lockin-400" />
+            </div>
+            <div>
+              <label for="email" class="mb-2 block text-sm font-medium text-slate-200">Email Address</label>
+              <input id="email" type="email" placeholder="you@example.com" class="w-full rounded-2xl border border-white/10 bg-slate-950/60 px-4 py-3 text-white placeholder:text-slate-500 outline-none ring-0 transition focus:border-lockin-400" />
+            </div>
+            <button type="submit" class="inline-flex w-full items-center justify-center rounded-2xl bg-white px-5 py-3.5 text-sm font-semibold text-slate-900 transition hover:bg-slate-100">
+              Subscribe Now
+            </button>
+          </form>
+        </div>
+
+        <div id="contact" class="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+          <p class="text-sm font-semibold uppercase tracking-[0.25em] text-lockin-300">Contact Us</p>
+          <h2 class="mt-3 text-3xl font-bold">Have questions or partnership ideas?</h2>
+          <p class="mt-3 text-sm leading-6 text-slate-300">
+            Reach out to us and we will get back to you soon.
+          </p>
+
+          <div class="mt-6 space-y-4">
+            <a href="mailto:hello@lockin.app" class="flex items-center justify-center rounded-2xl bg-lockin-500 px-5 py-3.5 text-sm font-semibold text-white transition hover:bg-lockin-400">
+              Contact Us
+            </a>
+            <div class="rounded-2xl border border-white/10 bg-slate-950/50 p-5 text-sm text-slate-300">
+              Email: <span class="font-medium text-white">hello@lockin.app</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10">
+      <div class="mx-auto flex max-w-7xl flex-col gap-3 px-6 py-6 text-sm text-slate-400 sm:flex-row sm:items-center sm:justify-between lg:px-8">
+        <p>© 2026 LockIn. All rights reserved.</p>
+        <p>Designed to help people stay organized, accountable, and consistent.</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
